@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\wjohnst1\\OneDrive - Providence College\\CSC 225\\Assignment 6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC3AAE9E-9404-4785-A6F2-87B91B2D2524}|Assignment 6.vcxproj|C:\\Users\\wjohnst1\\OneDrive - Providence College\\CSC 225\\Assignment 6\\Assignment 6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DC3AAE9E-9404-4785-A6F2-87B91B2D2524}|Assignment 6.vcxproj|solutionrelative:Assignment 6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 239,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Assignment 6.cpp",
+              "DocumentMoniker": "C:\\Users\\wjohnst1\\OneDrive - Providence College\\CSC 225\\Assignment 6\\Assignment 6.cpp",
+              "RelativeDocumentMoniker": "Assignment 6.cpp",
+              "ToolTip": "C:\\Users\\wjohnst1\\OneDrive - Providence College\\CSC 225\\Assignment 6\\Assignment 6.cpp",
+              "RelativeToolTip": "Assignment 6.cpp",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAAADQAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-12T13:37:01.864Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
